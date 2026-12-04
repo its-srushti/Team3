@@ -6,8 +6,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class yaswanthController {
 
-    @GetMapping("/Yaswanth")
+    @GetMapping("/yaswanth")
     public String home() {
-        return "Welcome Yaswanth Team 3 Application doomsday";
+        return "Welcome to yaswanth.. Team 3 Application";
     }
 }
