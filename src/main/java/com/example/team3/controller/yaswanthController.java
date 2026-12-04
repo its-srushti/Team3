@@ -8,6 +8,6 @@ public class yaswanthController {
 
     @GetMapping("/yaswanth")
     public String home() {
-        return "Welcome to yaswanth.. Team 3 Application";
+        return "Welcome Yaswanth Team 3 Application";
     }
 }
